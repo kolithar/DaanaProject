@@ -1,0 +1,23 @@
+body {
+  background: #f7f7f7;
+}
+
+.auth-message {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.auth-message-error {
+  background: #ffe5e5;
+  color: #9f1d1d;
+}
+
+.nav-menu {
+  align-items: center;
+}
+
+.testimonial-card h4 {
+  margin-bottom: 8px;
+}

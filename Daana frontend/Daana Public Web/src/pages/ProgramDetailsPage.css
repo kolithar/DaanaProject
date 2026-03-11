@@ -1,0 +1,284 @@
+.program-details-page {
+  padding-top: 24px;
+  padding-bottom: 48px;
+}
+
+.program-loading {
+  padding-top: 120px;
+  padding-bottom: 48px;
+  min-height: 60vh;
+}
+
+.program-hero {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  min-height: 360px;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.2);
+}
+
+.program-hero-image {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.program-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgba(15, 23, 42, 0.78), rgba(245, 26, 45, 0.44));
+}
+
+.program-hero-content {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2;
+  color: #fff;
+}
+
+.program-kicker {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.program-hero-content h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.program-hero-content p {
+  opacity: 0.92;
+}
+
+.program-hero-meta {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.program-hero-meta span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.program-progress-card {
+  margin-top: 18px;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e6ebf2;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.program-progress-card h3 {
+  margin-bottom: 6px;
+}
+
+.program-progress-card p {
+  color: #667085;
+}
+
+.program-progress-right {
+  min-width: 260px;
+  width: min(420px, 100%);
+}
+
+.program-progress-right span {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.program-layout {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.program-main,
+.program-side {
+  display: grid;
+  gap: 16px;
+}
+
+.program-card {
+  background: #fff;
+  border: 1px solid #e7edf3;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.program-card h2,
+.program-card h3 {
+  margin-bottom: 10px;
+}
+
+.program-card p {
+  color: #4b5563;
+}
+
+.program-info-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.program-info-grid div {
+  border-radius: 10px;
+  border: 1px solid #edf2f7;
+  background: #f9fbfd;
+  padding: 12px;
+}
+
+.program-info-grid strong,
+.program-info-grid span {
+  display: block;
+}
+
+.program-info-grid strong {
+  font-size: 0.86rem;
+  margin-bottom: 3px;
+}
+
+.program-info-grid span {
+  color: #4b5563;
+}
+
+.program-video-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+.program-video-wrap iframe {
+  display: block;
+  border: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.program-doc-list {
+  display: grid;
+  gap: 8px;
+}
+
+.program-doc-link {
+  display: inline-block;
+  width: fit-content;
+  text-decoration: none;
+  color: #c71f30;
+  font-weight: 600;
+}
+
+.program-charity-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.program-charity-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid #e8eef5;
+}
+
+.program-charity-row h4 {
+  margin-bottom: 4px;
+}
+
+.program-charity-row small {
+  color: #667085;
+}
+
+.program-donation-form {
+  border-radius: 14px;
+}
+
+.program-amount-chips {
+  margin-bottom: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.program-amount-chip {
+  border: 1px solid #d5deea;
+  border-radius: 9px;
+  background: #fff;
+  padding: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.program-amount-chip:hover {
+  border-color: #c71f30;
+}
+
+.program-amount-chip.is-active {
+  color: #fff;
+  border-color: #c71f30;
+  background: linear-gradient(135deg, #f51a2d, #e51024);
+}
+
+.program-contact-list {
+  display: grid;
+  gap: 8px;
+}
+
+.program-contact-list a {
+  color: #c71f30;
+  text-decoration: none;
+}
+
+@media (max-width: 980px) {
+  .program-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .program-hero-image {
+    height: 320px;
+  }
+
+  .program-hero-content {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .program-hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .program-progress-right {
+    min-width: 100%;
+  }
+
+  .program-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
